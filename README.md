@@ -1,5 +1,3 @@
-# batalha-naval
-Jogo de Batalha Naval em Python com tabuleiro 6x6 e ranking dos 10 melhores resultados
 # ⚓ Batalha Naval
 
 Jogo de Batalha Naval feito em Python, projeto final da disciplina de Introdução à Programação do curso de Análise e Desenvolvimento de Sistemas da FGV.
