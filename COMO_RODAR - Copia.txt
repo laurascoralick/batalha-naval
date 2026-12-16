@@ -1,0 +1,21 @@
+COMO RODAR O JOGO NO VS CODE
+
+1. Abra o VS Code e vá em Arquivo > Abrir Pasta.
+2. Escolha esta pasta (já extraída do zip, onde aparecem os arquivos .py).
+3. Instale a extensão "Python" (da Microsoft) se o VS Code oferecer.
+4. Clique no arquivo main.py.
+5. Clique no botão de play (triângulo) no canto superior direito.
+6. O jogo abre no painel "Terminal" embaixo. Clique ali e digite:
+   1  (para jogar) e depois as jogadas, por exemplo: C 6
+   -1 desiste e volta ao menu.
+
+SE DER ERRO
+- "Python was not found": no terminal do VS Code digite: py main.py
+- O play pede um interpretador: Ctrl+Shift+P, digite
+  "Python: Select Interpreter" e escolha o Python da lista.
+
+ARQUIVOS
+- main.py, Tabuleiro.py, Exibicao.py, Persistencia.py, FrontEnd.py: o jogo
+  (os cinco precisam ficar juntos na mesma pasta, com esses nomes)
+- Idealizacao_Batalha_Naval.docx e .pdf: documento de idealização (Word editável e PDF)
+- ranking.txt: criado sozinho quando alguém ganha a primeira partida
